@@ -1,4 +1,4 @@
-
+# TO BE ARCHIVED - DO NOT USE
 BIND DNS SERVICE
 
 This repository provides a GitOps-based automation framework for managing BIND DNS infrastructure using Ansible.
